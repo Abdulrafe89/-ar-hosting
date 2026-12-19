@@ -21,7 +21,7 @@
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav id="nav">
-      <a href="#features">Features</a><a href="#plans">Plans</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="customer.html">Client area</a>
+      <a href="#features">Features</a><a href="#plans">Plans</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
       <a class="nav-cta" href="#waitlist">Join waitlist <span>↗</span></a>
     </nav>
   </header>
@@ -86,15 +86,15 @@
     </section>
 
     <section class="waitlist-section" id="waitlist"><div class="wrap waitlist-wrap">
-      <div class="waitlist-copy"><div class="eyebrow">BE FIRST IN LINE</div><h2>Ready when<br><span class="gradient-text">your world is.</span></h2><p>Join the AR HOSTING early-interest list. This demo stores your entry only in this browser; it does not send data to a server.</p><div class="waitlist-note"><span>✦</span> No payment. No commitment. Just launch updates once a real contact channel is configured.</div></div>
+      <div class="waitlist-copy"><div class="eyebrow">BE FIRST IN LINE</div><h2>Ready when<br><span class="gradient-text">your world is.</span></h2><p>Join the AR HOSTING early-interest list. Your early-access request will be submitted to AR HOSTING when the Supabase configuration is completed.</p><div class="waitlist-note"><span>✦</span> No payment. No commitment. Just launch updates once a real contact channel is configured.</div></div>
       <form class="waitlist-form" id="waitlistForm">
         <div class="form-kicker">EARLY ACCESS / REQUEST</div>
         <label for="playerName">Your name</label><input id="playerName" name="name" placeholder="Minecraft username or name" maxlength="50" required>
         <label for="playerEmail">Email address</label><input id="playerEmail" name="email" type="email" placeholder="you@example.com" maxlength="100" required>
         <label for="edition">Edition</label><select id="edition" name="edition"><option>Java Edition</option><option>Bedrock Edition</option><option>Both / Cross-play</option><option>Not sure yet</option></select>
         <label for="plan">Interested plan</label><select id="plan" name="plan"><option>Dirt — 2 GB concept</option><option>Grass — 4 GB concept</option><option>Stone — 6 GB concept</option><option>Just exploring</option></select>
-        <button class="button button-primary form-submit" type="submit">Save interest on this device <span>→</span></button>
-        <p class="form-status" id="formStatus" role="status">DEMO FORM · LOCAL DEVICE ONLY</p>
+        <button class="button button-primary form-submit" type="submit">Submit early-access request <span>→</span></button>
+        <p class="form-status" id="formStatus" role="status">EARLY ACCESS FORM</p>
       </form>
     </div></section>
 
@@ -109,6 +109,8 @@
   </main>
 
   <footer class="footer"><div class="wrap footer-main"><a class="brand" href="#home"><span class="brand-mark">AR<span>_</span></span><span class="brand-name">AR HOSTING<small>GAME SERVER CLOUD</small></span></a><p>Build a world worth coming back to.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="wrap footer-bottom"><span>© <span id="year"></span> AR HOSTING. Independent hosting concept.</span><span>Not affiliated with Mojang or Microsoft.</span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

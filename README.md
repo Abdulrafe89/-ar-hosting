@@ -38,3 +38,7 @@ You will need:
 - Compliance with Minecraft EULA and Usage Guidelines
 
 Do not put API keys, passwords, payment secrets, or server credentials in frontend JavaScript or a public GitHub repository.
+
+
+## Supabase-connected starter
+See `SETUP-HINGLISH.txt` and `database-v2.sql`. Put only the Supabase Project URL and public anon/publishable key in `config.js`. Never commit a service_role key.

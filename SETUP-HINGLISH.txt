@@ -1,0 +1,63 @@
+AR HOSTING FULL STACK STARTER — ANDROID SETUP
+
+Is update mein:
+- Supabase email/password customer signup aur login
+- Customer portal mein apne orders/servers ka view
+- Admin login with role check
+- Admin dashboard counts, customer list aur waitlist list
+- Main website waitlist ka Supabase insert
+
+Abhi bhi ye cheezein live NAHI hain:
+- Minecraft server provisioning / Pterodactyl controls
+- Payments, subscriptions, refunds
+- Customer order creation
+- VPS infrastructure
+
+1) SUPABASE CONFIG
+Supabase Dashboard > Project Settings > API (ya API Keys) kholo.
+Project URL aur anon/public key (ya publishable key) copy karo.
+config.js mein placeholders replace karo.
+Service_role / secret key kabhi config.js, GitHub ya browser mein mat daalna.
+
+2) DATABASE UPGRADE
+Supabase > SQL Editor > New Query kholo.
+database-v2.sql ka poora code paste karke Run karo.
+Ye new signup ke liye profiles row banata hai aur admin read policies lagata hai.
+
+3) GITHUB UPLOAD
+Existing -ar-hosting repository ke ROOT mein ye files upload/replace karo:
+index.html, script.js, config.js, admin.html, customer.html, dashboard.css
+database-v2.sql ko bhi repo mein rakh sakte ho (ismein credentials nahi hain).
+Existing style.css aur assets/ folder ko preserve karo.
+HTML files assets/ ke andar mat daalna.
+
+4) CUSTOMER ACCOUNT
+Deploy ke baad kholo:
+https://abdulrafe89.github.io/-ar-hosting/customer.html
+Email aur strong password se account banao. Agar email confirmation on hai, inbox/spam se confirm karo.
+
+5) APNA ACCOUNT ADMIN BANANA
+Account create aur confirm hone ke baad Supabase SQL Editor mein ye one-time query run karo.
+Email ko apne exact login email se replace karo:
+update public.profiles set role = 'admin' where email = 'YOUR_LOGIN_EMAIL';
+Sirf apne khud ke account ko admin banao.
+Phir kholo:
+https://abdulrafe89.github.io/-ar-hosting/admin.html
+Same email/password se sign in karo.
+
+6) WAITLIST
+Landing page ka form ab name/email Supabase waitlist table mein insert karega.
+Admin page waitlist entries dikha sakta hai, admin promotion aur SQL upgrade ke baad.
+
+TROUBLESHOOTING
+- Database not configured: config.js placeholders abhi replace nahi hue.
+- Invalid API key: Project URL/key dobara copy karo; anon/public ya publishable key use karo.
+- Email not confirmed: inbox/spam check karo.
+- Profile missing: database-v2.sql ko account signup se pehle run karo.
+- Admin permission error: exact login email ke liye one-time role update query run karo.
+- GitHub Pages update mein kuch minute lag sakte hain.
+
+Security:
+- Supabase service_role key, database password, payment secrets ya server credentials public repository mein kabhi upload mat karna.
+- Admin role sirf SQL Editor se assign karo.
+- Payments aur actual game servers tab tak enable mat karo jab tak secure backend, VPS, backups, monitoring aur support ready na hon.
